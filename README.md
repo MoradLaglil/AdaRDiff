@@ -1,5 +1,21 @@
 <div align="center">
 
+# AdaRDiff
+
+### Learning to Difference: Adaptive Reversible Differencing (AdaRDiff) for Time Series Forecasting
+
+Welcome! 👋 This is the official PyTorch implementation of **AdaRDiff**, a learnable and reversible differencing module for time series forecasting.
+
+[![AAAI 2027](https://img.shields.io/badge/AAAI-2027-1f6feb)](#citation)
+[![arXiv](https://img.shields.io/badge/arXiv-2608.28134-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2608.28134)
+[![Python](https://img.shields.io/badge/Python-3.9%2B-3776ab?logo=python&logoColor=white)](https://www.python.org/)
+[![PyTorch](https://img.shields.io/badge/PyTorch-2.0%2B-ee4c2c?logo=pytorch&logoColor=white)](https://pytorch.org/)
+[![License](https://img.shields.io/badge/License-Apache%202.0-2ea44f)](LICENSE)
+
+📄 **Paper:** [arXiv version](https://arxiv.org/abs/2608.28134) &nbsp;·&nbsp; 🏆 Published at **AAAI 2027**
+
+</div>
+
 <p align="center">
   <img src="assets/fig1_overview.png" width="82%" alt="AdaRDiff overview">
 </p>
@@ -252,4 +268,4 @@ This project is released under the [Apache License 2.0](LICENSE).
 
 ## Contact
 
-Questions, bug reports and ideas are welcome. Please open an issue.
+Questions, bug reports and ideas are welcome. Please open an issue, or write to Morad Laglil at [morad.laglil@univ-grenoble-alpes.fr](mailto:morad.laglil@univ-grenoble-alpes.fr).
