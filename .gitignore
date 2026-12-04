@@ -1,0 +1,24 @@
+# data (see "Data" in README.md)
+dataset/*
+!dataset/.gitkeep
+
+# run artifacts
+checkpoints/
+results/
+logs/
+*.npy
+*.pth
+
+# python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+venv/
+
+# editors / OS
+.vscode/
+.idea/
+.lh/
+.DS_Store
